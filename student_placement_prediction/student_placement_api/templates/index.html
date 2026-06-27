@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Placement Prediction</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Placement Prediction</h1>
+
+    <form action="/predict" method="POST">
+
+        <label>Age</label>
+        <input type="number" name="Age" min="18" max="30" required>
+
+        <label>Gender</label>
+        <select name="Gender" required>
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+
+        <label>Stream</label>
+        <select name="Stream" required>
+            <option value="">Select Stream</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Electronics And Communication">Electronics And Communication</option>
+            <option value="Mechanical">Mechanical</option>
+            <option value="Electrical">Electrical</option>
+            <option value="Civil">Civil</option>
+        </select>
+
+        <label>Number of Internships</label>
+        <input type="number" name="Internships" min="0" max="10" required>
+
+        <label>CGPA</label>
+        <input type="number" step="0.01" min="0" max="10" name="CGPA" required>
+
+        <label>Hostel</label>
+        <select name="Hostel" required>
+            <option value="">Select Option</option>
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>History Of Backlogs</label>
+        <select name="HistoryOfBacklogs" required>
+            <option value="">Select Option</option>
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <button type="submit">
+            Predict Placement
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>

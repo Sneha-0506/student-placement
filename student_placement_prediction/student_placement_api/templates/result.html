@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="result-card">
+
+    <h2>Prediction Result</h2>
+
+    {% if color == "green" %}
+
+        <h1 class="success">
+            🎉 Placed
+        </h1>
+
+        <p>{{ prediction }}</p>
+
+    {% else %}
+
+        <h1 class="fail">
+            ❌ Not Placed
+        </h1>
+
+        <p>{{ prediction }}</p>
+
+    {% endif %}
+
+    <a href="/">
+        <button class="back-btn">
+            Predict Again
+        </button>
+    </a>
+
+</div>
+
+</body>
+
+</html>
